@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clientes - SyncWork</title>
+  <link rel="stylesheet" href="../../pages/inicio/style.css">
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav">
+    <a class="brand" href="../../pages/inicio/index.html">
+      <img src="../../assets/img/logo.png" alt="SyncWork" class="brand-logo">
+      <span>SyncWork</span>
+    </a>
+    <button class="burger" aria-label="Abrir menú" aria-expanded="false">
+      <span></span>
+    </button>
+    <div class="menu" id="menu">
+      <a href="../../pages/inicio/caracteristicas.html">Características</a>
+      <a href="../../pages/inicio/index.html#precios">Precios</a>
+      <a class="is-active" href="../../pages/inicio/clientes.html">Clientes</a>
+      <span class="spacer"></span>
+      <a class="cta cta--ghost" href="../../pages/inicio/ingreso.php">Ingresar</a>
+      <a class="cta cta--solid" href="../../pages/inicio/demo.html">Solicitar demo</a>
+    </div>
+  </nav>
+</header>
+
+<!-- Empresas al inicio -->
+<section class="section" id="empresas">
+  <h2>Empresas que confían en SyncWork</h2>
+  <p class="lead">Líderes en retail, comida rápida, turismo y consumo masivo ya gestionan sus equipos con nuestro sistema.</p>
+
+  <div class="grid-3">
+    <article class="card"><img src="../../fotos/adidas.png" alt="Starbucks"></article>
+    <article class="card"><img src="../../fotos/nike.png" alt="Starbucks"></article>
+    <article class="card"><img src="../../fotos/ig.png" alt="Starbucks"></article>
+    <article class="card"><img src="../../fotos/domino.png" alt="Starbucks"></article>
+    <article class="card"><img src="../../fotos/sb.png" alt="Starbucks"></article>
+    <article class="card"><img src="../../fotos/twi.png" alt="Starbucks"></article>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Ventajas de SyncWork</h2>
+  <p class="lead">Miles de colaboradores y supervisores ya usan SyncWork. 
+  Menos horas de coordinación, más foco en el crecimiento de tu empresa.</p>
+
+  <div class="grid-3">
+    <article class="card">
+      <div class="icon">⏱</div>
+      <h3>Ahorro de tiempo</h3>
+      <p>Reduce hasta un 35% el tiempo de planificación de turnos.</p>
+    </article>
+    <article class="card">
+      <div class="icon">📊</div>
+      <h3>Escalable</h3>
+      <p>Funciona desde 10 hasta miles de empleados sin perder control.</p>
+    </article>
+    <article class="card">
+      <div class="icon">🔒</div>
+      <h3>Seguridad</h3>
+      <p>Cumplimiento GDPR, roles, permisos y auditoría completa.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="precios">
+  <h2>Planes y precios</h2>
+  <p class="lead">Paga solo por usuarios activos. Soporte en español y onboarding incluido.</p>
+
+  <div class="pricing">
+    <div class="plan">
+      <h3>Starter</h3>
+      <p class="price">$29/mes</p>
+      <ul class="features">
+        <li>Hasta 25 usuarios</li>
+        <li>Turnos básicos</li>
+        <li>Reportes esenciales</li>
+      </ul>
+      <a class="btn btn--ghost" href="../../pages/inicio/demo.html">Comenzar</a>
+    </div>
+
+    <div class="plan highlight">
+      <h3>Pro</h3>
+      <p class="price">$79/mes</p>
+      <ul class="features">
+        <li>Hasta 100 usuarios</li>
+        <li>Reglas avanzadas & aprobaciones</li>
+        <li>Exportación a nómina</li>
+      </ul>
+      <a class="btn btn--primary" href="../../pages/inicio/demo.html">Probar Pro</a>
+    </div>
+
+    <div class="plan">
+      <h3>Empresa</h3>
+      <p class="price">A medida</p>
+      <ul class="features">
+        <li>Usuarios ilimitados</li>
+        <li>SSO, roles y auditoría</li>
+        <li>SLA y soporte dedicado</li>
+      </ul>
+      <a class="btn btn--dark" href="../../pages/inicio/demo.html">Hablar con ventas</a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final" id="demo">
+  <div>
+    <h2 style="margin:0 0 6px;">¿Listo para ordenar tus horarios?</h2>
+    <p style="margin:0;">Agenda una demo y te ayudamos a migrar desde tus planillas actuales.</p>
+  </div>
+  <div class="row" style="justify-content:flex-end;">
+    <a class="btn btn--primary" href="../../pages/inicio/demo.html">Agendar demo</a>
+    <a class="btn btn--ghost" href="../../pages/inicio/index.html">Volver al inicio</a>
+  </div>
+</section>
+
+<footer class="footer">
+  © <span id="year"></span> SyncWork · Política de privacidad · Términos
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+<script src="../../pages/inicio/app.js" defer></script>
+</body>
+</html>

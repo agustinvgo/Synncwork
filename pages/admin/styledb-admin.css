@@ -1,0 +1,604 @@
+:root {
+  --primary:#0F3D5E;
+  --primary-600:#0b2f49;
+  --accent:#D88E3D;
+  --accent-600:#C55A2B;
+  --bg:#F7F9FC;
+  --surface:#fff;
+  --text:#0F172A;
+  --muted:#64748B;
+  --border:#E5E7EB;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(2,6,23,0.08);
+  --unread-notification-bg: #e6f7ff; /* Light blue for unread notifications */
+}
+
+/* RESET */
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{
+  height:100%;
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Inter,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  overflow-y:auto;
+  scroll-behavior:smooth;
+}
+
+/* SIDEBAR */
+.sidebar{
+  width:260px;
+  background:var(--primary);
+  color:#fff;
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  position:fixed;
+  box-shadow:var(--shadow);
+  overflow-y:auto;
+}
+.sidebar h2{
+  text-align:center;
+  padding:22px;
+  font-size:1.4rem;
+  background:var(--primary-600);
+  margin:0;
+}
+.user{
+  text-align:center;
+  font-weight:600;
+  color:var(--accent);
+  padding:14px;
+  border-bottom:1px solid rgba(255,255,255,0.2);
+  cursor:pointer;
+}
+.menu{
+  flex:1;
+  padding:14px 0;
+}
+.menu ul{
+  list-style:none;
+}
+.menu-item{padding:8px 0;}
+.menu-item > span, .submenu li {
+  cursor: pointer;
+  display: block;
+  padding: 10px 20px;
+  transition: background .25s;
+  border-radius: 4px;
+  margin: 2px 8px;
+}
+
+.menu-item > span:hover, .submenu li:hover {
+  background: var(--primary-600);
+}
+
+.submenu{
+  display:none;
+  background:rgba(255,255,255,0.08);
+  border-left:3px solid var(--accent);
+  margin:6px 0;
+  padding: 5px 0;
+  animation:fadeIn .3s ease;
+}
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(-5px);}
+  to{opacity:1;transform:translateY(0);}
+}
+.logout{
+  text-align:center;
+  padding:16px;
+  background:var(--accent);
+  color:#fff;
+  border:none;
+  font-weight:700;
+  cursor:pointer;
+  transition:background .2s;
+}
+.logout:hover{
+  background:var(--accent-600);
+}
+
+/* MAIN */
+.main{
+  margin-left:260px;
+  padding:30px;
+  width:calc(100% - 260px);
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  gap:30px;
+  overflow-y:auto;
+}
+
+/* TARJETAS */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:24px;
+}
+.card{
+  background:var(--surface);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  border:1px solid var(--border);
+  padding:20px;
+}
+.card h2{
+  margin-top:0;
+  margin-bottom:12px;
+  font-size:1.2rem;
+  color:var(--primary);
+}
+.notification{
+  padding:8px 0;
+  border-bottom:1px solid var(--border);
+}
+.notification:last-child{
+  border:none;
+}
+
+/* FORMULARIOS Y TABLAS */
+input,select{
+  padding:10px;
+  border-radius:10px;
+  border:1px solid var(--border);
+  background:#fff;
+  width:100%;
+}
+input::placeholder{
+  color:var(--muted);
+  font-style:italic;
+}
+.btn{
+  background:var(--primary);
+  color:#fff;
+  border:none;
+  padding:8px 14px;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:700;
+  transition:background .2s,transform .1s;
+}
+.btn:hover{
+  background:var(--primary-600);
+  transform:translateY(-1px);
+}
+.btn-danger{
+  background:#dc2626;
+}
+.btn-danger:hover{
+  background:#b91c1c;
+}
+.grid-form{
+  display:grid;
+  gap:14px;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+}
+.form-actions{
+  grid-column:1/-1;
+  text-align:right;
+  margin-top:6px;
+}
+.search-box{
+  display:flex;
+  gap:10px;
+  margin-bottom:10px;
+}
+.search-box input{flex:1;}
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:10px;
+}
+th,td{
+  border:1px solid var(--border);
+  padding:10px;
+  text-align:left;
+}
+th{
+  background:var(--primary);
+  color:#fff;
+  text-transform:uppercase;
+  font-size:.85rem;
+}
+tr:nth-child(even){
+  background:var(--bg);
+}
+img.user-photo{
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+/* DRAWER PERFIL */
+.drawer{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.45);
+  display:none;
+  place-items:center;
+  z-index:100;
+  overflow-y:auto;
+}
+.drawer.open{display:grid;}
+.panel{
+  background:var(--surface);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  width:min(520px,94vw);
+  padding:24px;
+  margin:40px 0;
+}
+.avatar-lg{
+  width:84px;
+  height:84px;
+  border-radius:50%;
+  background:url('https://i.pravatar.cc/100?img=8')center/cover no-repeat;
+  margin-bottom:10px;
+}
+.toast{
+  position:fixed;
+  bottom:16px;
+  right:16px;
+  background:var(--primary);
+  color:#fff;
+  padding:10px 14px;
+  border-radius:10px;
+  display:none;
+  z-index:150;
+}
+.toast.show{display:block;}
+
+/* CREAR HORARIOS */
+.toolbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-bottom:10px;
+  flex-wrap:wrap;
+}
+.toolbar-left,.toolbar-right{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.crear-horarios-container{
+  display:flex;
+  gap:20px;
+  height:70vh;
+  overflow:hidden;
+}
+.horarios-izquierda{
+  flex:2;
+  display:flex;
+  flex-direction:column;
+  overflow:auto;
+}
+.scrollable{
+  overflow:auto;
+  max-height:63vh;
+}
+.horarios-derecha{
+  flex:1;
+  background:var(--bg);
+  border-radius:var(--radius);
+  padding:10px;
+  overflow:auto;
+  box-shadow:inset 0 0 6px rgba(0,0,0,0.05);
+}
+#listaUsuarios>div{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:8px;
+  margin-bottom:6px;
+  box-shadow:var(--shadow);
+}
+/* Notification count in sidebar */
+.notification-count {
+  background-color: var(--accent-color); /* Or any distinct color */
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 0.7em;
+  margin-left: 5px;
+  vertical-align: super;
+}
+
+.notification-count.has-unread {
+  background-color: #ff4d4d; /* Red for unread */
+}
+
+/* Notifications list styling */
+#notifications-list {
+  max-height: 300px; /* Adjust as needed */
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px;
+  background-color: var(--surface);
+}
+
+.notification {
+  padding: 10px;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.notification:last-child {
+  border-bottom: none;
+}
+
+.notification:hover {
+  background-color: var(--hover-bg);
+}
+
+.notification.unread {
+  background-color: var(--unread-notification-bg); /* Light blue or yellow */
+  font-weight: bold;
+}
+
+.notification-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.notification-time {
+  font-size: 0.8em;
+  color: var(--muted);
+}
+
+.notification-body {
+  font-size: 0.9em;
+  color: var(--text);
+}
+.error-message {
+  color: red;
+  font-size: 0.8em;
+  margin-top: 5px;
+  display: block; /* Ensure it takes its own line */
+}
+.sidebar-logo {
+  max-height: 50px; /* Recommended height */
+  object-fit: contain;
+  margin: 10px auto; /* Center it */
+  display: block;
+}
+
+.generator-layout {
+  display: grid;
+  grid-template-columns: 1fr minmax(300px, 50%); /* Parameters take remaining, users max 50% */
+  gap: 30px;
+  margin-top: 20px;
+}
+.generator-params h3, .generator-users h3 {
+  color: var(--primary);
+  margin-bottom: 15px;
+}
+.param-group {
+  margin-bottom: 15px;
+}
+.param-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+.time-inputs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+#btnGenerarPrototipo {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  margin-top: 10px;
+}
+.user-list-container {
+  max-height: 300px;
+  overflow-y: auto; /* For vertical scroll of the list */
+  overflow-x: auto; /* For horizontal scroll of the table */
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px; /* Re-add padding */
+}
+.user-select-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.user-select-table td {
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+.user-select-table tr:last-child td {
+  border-bottom: none;
+}
+.col-checkbox {
+  width: 1%;
+}
+.col-name, .col-availability {
+  white-space: nowrap;
+}
+.col-availability {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.user-list-item:last-child {
+  border-bottom: none;
+}
+.result-container {
+  margin-top: 30px;
+}
+
+/* LEGAL SECTION */
+.legal-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.legal-header h2 {
+  font-size: 1.8rem;
+}
+.legal-header p {
+  font-size: 1.1rem;
+  color: var(--muted);
+  max-width: 600px;
+  margin: 0 auto;
+}
+.legal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+.legal-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 25px;
+  text-align: center;
+}
+.legal-icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+.legal-card h3 {
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+.legal-card p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.legal-card ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  margin-top: 15px;
+}
+.legal-card li {
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+.legal-disclaimer {
+  text-align: center;
+  font-style: italic;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.schedule-result-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+.schedule-result-table th, .schedule-result-table td {
+  border: 1px solid var(--border);
+  padding: 8px;
+  text-align: center;
+}
+.schedule-result-table th {
+  background-color: var(--primary-600);
+}
+.status-ok {
+  color: green;
+  font-weight: bold;
+}
+.status-faltan {
+  color: red;
+  font-weight: bold;
+}
+
+/* Styles for Editable Schedule */
+.editable-schedule td {
+  padding: 2px; /* Reduce padding to give more space to the input */
+}
+.editable-schedule .shift-input {
+  width: 100%;
+  height: 38px; /* Taller input */
+  border: 1px solid transparent; /* No border until focused */
+  text-align: center;
+  font-size: 0.9rem;
+  background-color: #f0f0f0;
+  transition: all 0.2s ease;
+}
+.editable-schedule .shift-input:hover {
+  background-color: #e9e9e9;
+}
+.editable-schedule .shift-input:focus {
+  background-color: #fff;
+  border-color: var(--accent);
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(216, 142, 61, 0.3);
+  position: absolute; /* Allow it to expand without pushing other elements */
+  z-index: 10; /* Bring it to the front */
+  width: 150px; /* Expanded width */
+  height: 45px; /* Expanded height */
+  font-size: 1rem; /* Larger font */
+  padding: 5px; /* Add some padding */
+  transform: translate(-25%, -25%); /* Center the expansion */
+}
+
+/* --- Schedule Table Enhancements --- */
+.table-container {
+  max-height: 70vh; /* Set a max height for the container */
+  overflow: auto;   /* Enable scrolling */
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.schedule-table th {
+  position: -webkit-sticky; /* For Safari */
+  position: sticky;
+  top: 0;
+  z-index: 2; /* Ensure header is above body content */
+}
+
+/* First column sticky */
+.schedule-table .user-name {
+  position: -webkit-sticky;
+  position: sticky;
+  left: 0;
+  background-color: var(--surface); /* Match row background */
+  z-index: 3; /* Above header when scrolling horizontally */
+  border-right: 2px solid var(--border);
+}
+
+/* Ensure the top-left corner is also sticky and on top */
+.schedule-table thead th:first-child {
+  left: 0;
+  z-index: 4;
+}
+
+.week-separator {
+  border-left: 3px solid var(--primary-600);
+}
+
+/* --- User Filter for Executive View --- */
+.user-filter-container {
+  margin-bottom: 15px;
+  padding: 10px;
+  background-color: var(--bg);
+  border-radius: var(--radius);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: center;
+}
+.user-filter-container label {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.user-filter-container input[type="checkbox"] {
+  width: auto; /* Override default full-width */
+  height: 1em;
+  width: 1em;
+}

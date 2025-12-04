@@ -1,0 +1,2 @@
+
+Table 'syncwork_db.feriados' doesn't exist en C:\xampp\htdocs\syncwork_project\backend\generar_prototipo_horario.php linea 90

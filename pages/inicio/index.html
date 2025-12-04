@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SyncWork</title>
+  <link rel="stylesheet" href="../../pages/inicio/style.css">
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav">
+    <a class="brand" href="../../pages/inicio/index.html">
+      <img src="../../assets/img/logo.png" alt="SyncWork" class="brand-logo">
+      <span>SyncWork</span>
+    </a>
+
+    <div class="menu" id="menu">
+      <a href="#caracteristicas">Características</a>
+      <a href="#precios">Precios</a>
+      <a href="../../pages/inicio/clientes.html">Clientes</a>
+      <a class="btn-login" href="../../pages/inicio/ingreso.php">Ingresar</a>
+      <a class="btn-demo" href="../../pages/inicio/demo.html">Solicitar demo</a>
+    </div>
+  </nav>
+</header>
+
+
+<section class="hero" id="producto">
+  <div>
+    <h1>Gestión de horarios empresariales<br/>sin hojas de cálculo ni caos</h1>
+    <p>Planifica turnos, administra disponibilidad, aprueba cambios y calcula horas extras en minutos. Integración con nómina y reportes en un clic.</p>
+    <div class="cta-row">
+      <a class="btn btn--primary" href="../../pages/inicio/demo.html">Probar gratis 31 días</a>
+      <a class="btn btn--ghost" href="#precios">Ver precios</a>
+    </div>
+    <p class="small">Sin tarjetas · Cancela cuando quieras</p>
+  </div>
+
+  <div class="hero-visual" aria-hidden="true">
+    
+    <div class="mock"></div>
+  </div>
+</section>
+
+<section class="stats" id="clientes">
+  <div class="stat"><h3>10.000+</h3><p>Empleados gestionados</p></div>
+  <div class="stat"><h3>120</h3><p>Empresas activas</p></div>
+  <div class="stat"><h3>99.95%</h3><p>Uptime garantizado</p></div>
+  <div class="stat"><h3>GDPR/ISO</h3><p>Cumplimiento & seguridad</p></div>
+</section>
+
+<section class="section" id="caracteristicas">
+  <h2>Todo lo que tu equipo necesita</h2>
+  <p class="lead">Automatiza la creación de turnos, evita solapamientos, centraliza solicitudes y notifica en tiempo real a cada colaborador.</p>
+
+  <div class="grid-3">
+    <article class="card">
+      <div class="icon">📅</div>
+      <h3>Turnos inteligentes</h3>
+      <p>Generación automática con reglas por área, locación y habilidades. Arrastra y suelta.</p>
+    </article>
+
+    <article class="card">
+      <div class="icon">✅</div>
+      <h3>Disponibilidad & cambios</h3>
+      <p>Los colaboradores declaran disponibilidad y proponen cambios; los jefes aprueban en un clic.</p>
+    </article>
+
+    <article class="card">
+      <div class="icon">📈</div>
+      <h3>Reportes & nómina</h3>
+      <p>Horas ordinarias, extra y ausencias listas para exportar a tu sistema de remuneraciones.</p>
+    </article>
+
+    <article class="card">
+      <div class="icon">🔔</div>
+      <h3>Alertas en tiempo real</h3>
+      <p>Notificaciones por email y app cuando hay reemplazos, vacaciones o horas por aprobar.</p>
+    </article>
+
+    <article class="card">
+      <div class="icon">🔐</div>
+      <h3>Seguridad empresarial</h3>
+      <p>SSO, roles y permisos, auditoría de cambios y cifrado en tránsito y reposo.</p>
+    </article>
+
+    <article class="card">
+      <div class="icon">📲</div>
+      <h3>App móvil</h3>
+      <p>Turnos en el bolsillo: ver, aceptar, intercambiar y fichar asistencia (opcional).</p>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="precios">
+  <h2>Precios simples</h2>
+  <p class="lead">Paga solo por usuarios activos. Soporte en español y onboarding incluido.</p>
+
+  <div class="pricing">
+    <div class="plan">
+      <h3>Starter</h3>
+      <p class="price">$29/mes</p>
+      <ul class="features">
+        <li>Hasta 25 usuarios</li>
+        <li>Turnos básicos</li>
+        <li>Reportes esenciales</li>
+      </ul>
+      <a class="btn btn--ghost" href="#demo">Comenzar</a>
+    </div>
+
+    <div class="plan highlight">
+      <h3>Pro</h3>
+      <p class="price">$79/mes</p>
+      <ul class="features">
+        <li>Hasta 100 usuarios</li>
+        <li>Reglas avanzadas & aprobaciones</li>
+        <li>Exportación a nómina</li>
+      </ul>
+      <a class="btn btn--primary" href="#demo">Probar Pro</a>
+    </div>
+
+    <div class="plan">
+      <h3>Empresa</h3>
+      <p class="price">A medida</p>
+      <ul class="features">
+        <li>Usuarios ilimitados</li>
+        <li>SSO, roles y auditoría</li>
+        <li>SLA y soporte dedicado</li>
+      </ul>
+      <a class="btn btn--dark" href="#contacto">Hablar con ventas</a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final" id="demo">
+  <div>
+    <h2 style="margin:0 0 6px;">¿Listo para ordenar tus horarios?</h2>
+    <p style="margin:0;">Agenda una demo y te ayudamos a migrar desde tus planillas actuales.</p>
+  </div>
+  <div class="row" style="justify-content:flex-end;">
+    <a class="btn btn--primary" href="../../pages/inicio/demo.html">Agendar demo</a>
+    <a class="btn btn--ghost" href="#producto">Volver al inicio</a>
+  </div>
+</section>
+
+<footer class="footer">
+  © <span id="y"></span> SyncWork · Política de privacidad · Términos
+</footer>
+
+<script src="../../pages/inicio/app.js" defer></script>
+</body>
+</html>

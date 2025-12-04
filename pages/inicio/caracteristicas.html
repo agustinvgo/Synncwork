@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SyncWork - Características</title>
+  <link rel="stylesheet" href="../../pages/inicio/style.css"> 
+  <style>
+    /* Estilo opcional para resaltar el enlace activo en la navegación */
+    .nav a.active-link {
+        font-weight: 600; /* Hace el texto más audaz */
+    }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav">
+    <a class="brand" href="../../pages/inicio/index.html">
+      <img src="../../assets/img/logo.png" alt="SyncWork" class="brand-logo">
+      <span>SyncWork</span>
+    </a>
+    <button class="burger" aria-label="Abrir menú" aria-expanded="false">
+      <span></span>
+    </button>
+    <div class="menu" id="menu">
+      <a class="active-link" href="#">Características</a> 
+      <a class="btn--ghost" href="../../pages/inicio/index.html#precios">Precios</a>
+      <a href="../../pages/inicio/clientes.html">Clientes</a>
+      <span class="spacer"></span>
+      <a class="cta cta--ghost" href="../../pages/inicio/ingreso.php">Ingresar</a>
+      <a class="cta cta--solid" href="../../pages/inicio/demo.html">Solicitar demo</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  
+  <section class="section" id="caracteristicas">
+    <h2>Todo lo que tu equipo necesita</h2>
+    <p class="lead">Automatiza la creación de turnos, evita solapamientos, centraliza solicitudes y notifica en tiempo real a cada colaborador.</p>
+
+    <div class="grid-3">
+      <article class="card">
+        <div class="icon">📅</div>
+        <h3>Turnos inteligentes y flexibles</h3>
+        <p>
+          Genera horarios semanales o mensuales en segundos utilizando <strong>algoritmos inteligentes</strong> que consideran las reglas específicas de tu negocio: por área, ubicación, certificación de empleados y las horas máximas permitidas. Simplemente arrastra, suelta y haz ajustes visuales en el calendario. Di adiós a la gestión manual y a los errores de planificación.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="icon">✅</div>
+        <h3>Gestión integral de disponibilidad y cambios</h3>
+        <p>
+          Tus colaboradores pueden <strong>declarar sus preferencias</strong> y disponibilidad horaria directamente desde la app móvil. Los cambios de turno, las solicitudes de vacaciones o los intercambios entre colegas son centralizados y se procesan mediante un flujo de <strong>aprobación de un solo clic</strong> para los jefes de equipo. Esto garantiza el cumplimiento de la política sin papeleo.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="icon">📈</div>
+        <h3>Reportes detallados y exportación a nómina</h3>
+        <p>
+          Obtén reportes detallados y precisos de las horas trabajadas, diferenciando automáticamente entre <strong>horas ordinarias, extras, dobles y ausencias</strong>. Todos los datos son auditables y están listos para <strong>exportar a tu sistema de remuneraciones (nómina)</strong> con formatos compatibles (CSV, Excel). Simplifica la liquidación de sueldos y minimiza los errores contables.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="icon">🔔</div>
+        <h3>Alertas y comunicación en tiempo real</h3>
+        <p>
+          Mantén a todos informados al instante. El sistema envía <strong>notificaciones automáticas</strong> por email y a la app móvil cuando se publica un nuevo horario, se aprueba una solicitud de vacaciones, hay un cambio de turno de última hora o faltan horas por aprobar. Mejora la comunicación interna y reduce las preguntas repetitivas.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="icon">🔐</div>
+        <h3>Seguridad y cumplimiento empresarial</h3>
+        <p>
+          Asegura la protección de tus datos con funcionalidades de nivel corporativo: <strong>SSO (Single Sign-On)</strong>, sistema avanzado de <strong>roles y permisos</strong> configurables, y <strong>auditoría completa</strong> de todos los cambios realizados. Cumplimos con estándares rigurosos como <strong>GDPR e ISO</strong>, utilizando cifrado de datos en tránsito y en reposo para máxima tranquilidad.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="icon">📲</div>
+        <h3>Experiencia completa con App móvil para empleados</h3>
+        <p>
+          Ofrece a tu equipo una herramienta potente en su bolsillo. La aplicación móvil permite a los empleados <strong>ver sus turnos al instante</strong>, aceptar o intercambiar coberturas, declarar su disponibilidad y, opcionalmente, <strong>fichar su asistencia</strong> (entrada y salida) desde ubicaciones autorizadas. Unifica la gestión y la participación del colaborador.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section class="cta-final" id="demo" style="margin-top: 40px;">
+    <div>
+      <h2 style="margin:0 0 6px;">¿Quieres ver estas funciones en acción?</h2>
+      <p style="margin:0;">Agenda una demo gratuita para ver cómo SyncWork transforma tus horarios.</p>
+    </div>
+    <div class="row" style="justify-content:flex-end;">
+      <a class="btn btn--primary" href="../../pages/inicio/demo.html">Agendar demo</a>
+      <a class="btn btn--ghost" href="../../pages/inicio/index.html#producto">Volver al inicio</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  © <span id="y"></span> SyncWork · Política de privacidad · Términos
+</footer>
+
+<script src="../../script.js/app.js" defer></script> 
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Solicitar demo — SyncWork</title>
+    <!-- CSS: sube dos niveles desde /pages/inicio -->
+    <link rel="stylesheet" href="../../pages/inicio/StyleDemo.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="sitebar">
+      <div class="brand">
+        <a href="../../pages/inicio/index.html" class="brand-link" aria-label="Volver al inicio">
+         
+          <span class="brand-mark"></span>
+          <span class="brand-text">SyncWork</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="wrap">
+      <div class="grid">
+        <!-- Columna izquierda -->
+        <section class="hero-copy">
+          <h1>
+            ¡Conoce todas las soluciones de <strong>SyncWork</strong> con una demo!
+          </h1>
+          <p>
+            Completa el siguiente formulario para que nos pongamos en contacto y te
+            mostraremos cómo planificar turnos, aprobar cambios y generar reportes
+            en minutos en una sola página.
+          </p>
+          <div class="screens">
+            <img
+              alt="Vista de SyncWork"
+              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1400&auto=format&fit=crop"
+            />
+          </div>
+        </section>
+
+        <!-- Columna derecha (formulario) -->
+        <aside class="card">
+          <h2>Completa el formulario para ver el recorrido</h2>
+          <p class="lead">Te enviaremos el acceso a tu correo.</p>
+
+          <form id="demoForm" novalidate>
+            <div class="row row-1">
+              <div class="field">
+                <label for="nombre">Tu nombre*</label>
+                <input class="input" id="nombre" name="nombre" required />
+              </div>
+              <div class="field">
+                <label for="apellido">Tu apellido*</label>
+                <input class="input" id="apellido" name="apellido" required />
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="field">
+                <label for="pais">País*</label>
+                <select class="select" id="pais" name="pais" required>
+                  <option value="" selected disabled>Selecciona…</option>
+                  <option>Chile</option>
+                  <option>Argentina</option>
+                  <option>Perú</option>
+                  <option>México</option>
+                  <option>Colombia</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="telefono">Teléfono (código + número)</label>
+                <input
+                  class="input"
+                  id="telefono"
+                  name="telefono"
+                  inputmode="tel"
+                  placeholder="+56 9 1234 5678"
+                />
+                <div class="hint">
+                  Usaremos WhatsApp sólo si lo autorizas luego.
+                </div>
+              </div>
+            </div>
+
+            <div class="row row-3">
+              <div class="field" style="grid-column: 1 / -1">
+                <label for="email">Tu correo del trabajo*</label>
+                <input
+                  class="input"
+                  id="email"
+                  name="email"
+                  type="email"
+                  required
+                />
+              </div>
+              <div class="field" style="grid-column: 1 / -1">
+                <label for="empresa">Empresa en la que trabajas*</label>
+                <input class="input" id="empresa" name="empresa" required />
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="field">
+                <label for="headcount"
+                  >¿Cuántos colaboradores hay en tu empresa?*</label
+                >
+                <select class="select" id="headcount" name="headcount" required>
+                  <option value="" disabled selected>Selecciona…</option>
+                  <option>1–10</option>
+                  <option>11–50</option>
+                  <option>51–200</option>
+                  <option>201–500</option>
+                  <option>500+</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="area">Área en la que te desempeñas*</label>
+                <select class="select" id="area" name="area" required>
+                  <option value="" disabled selected>Selecciona…</option>
+                  <option>RR. HH.</option>
+                  <option>Operaciones</option>
+                  <option>TI / Sistemas</option>
+                  <option>Finanzas</option>
+                  <option>Dirección</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="consent">
+              <input id="consent" type="checkbox" required />
+              <label for="consent">
+                He leído y acepto la
+                <a href="#" style="color: var(--brand); font-weight: 700"
+                  >política de privacidad</a
+                >
+                y la política de protección de datos.*
+              </label>
+            </div>
+
+            <button class="btn" type="submit">Continuar</button>
+            <div class="note-small">
+              Sin tarjetas. Puedes cancelar cuando quieras.
+            </div>
+          </form>
+
+          <!-- Mensaje de éxito -->
+          <div id="success" class="success">
+            <h3>¡Gracias! 🎉</h3>
+            <p>
+              Te enviaremos el acceso a los videos y la demo de SyncWork a tu
+              correo.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="sitebar sitebar--footer">
+      <div class="brand">
+        <span class="brand-mark"></span>
+        SyncWork
+      </div>
+      <span>© 2025 SyncWork.</span>
+      <nav>
+       
+      </nav>
+    </footer>
+
+    <!-- JS: sube dos niveles desde /pages/inicio -->
+    <script src="../../script.js/demo.js"></script>
+  </body>
+</html>
+
+
